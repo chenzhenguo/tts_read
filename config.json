@@ -1,0 +1,22 @@
+{
+    "api_key": "C",
+    "api_url": "https://tts.fahu.workers.dev/tts",
+    "api_voices_url": "https://tts.fahu.workers.dev/voices",
+    "voice": "zh-CN-Xiaoxiao:DragonHDFlashLatestNeural",
+    "style": "general",
+    "rate": -19,
+    "pitch": 0,
+    "auto_monitor": false,
+    "custom_replacements": [
+        {
+            "find": "/",
+            "replace": ""
+        },
+        {
+            "find": "*",
+            "replace": ""
+        }
+    ],
+    "segment_length": 105,
+    "show_subtitle": true
+}
